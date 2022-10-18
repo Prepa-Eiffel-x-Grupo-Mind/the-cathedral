@@ -1,0 +1,68 @@
+.wrap {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: url(/imagenes/Captura\ de\ pantalla\ .png);
+    background-size: cover;
+    background-position: center;
+}
+
+
+.wrap-texto {
+    color: #fff;
+    text-align: center;
+    width: 50%;
+    margin-top: 30px;
+}
+
+header {
+    background: #000123;
+    width: 100%;
+    clear: both;
+    content: '';
+    display: table;
+
+}
+
+menu {
+    width: 900px;
+    margin: 0 auto;
+}
+
+.img {
+    width: 350px;
+    height: 150px;
+    float: left;
+    padding: 10px;
+}
+
+nav {
+    float: right;
+}
+
+nav ul li {
+    list-style: none;
+    margin-left: 175px;
+    padding: 10px;
+    float: left;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    position: relative;
+}
+
+nav ul li a::before {
+    display: block;
+    content: '';
+    width: 100%;
+    background: transparent;
+    height: 10px;
+    top: 10;
+    position: absolute;
+    transition: widht 1s;
+}
