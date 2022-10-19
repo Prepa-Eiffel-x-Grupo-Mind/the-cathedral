@@ -1,0 +1,33 @@
+.wrap {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: url(images/image.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.wrap {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: url(images/image.png);
+    background-size: cover;
+    background-position: center;
+}
+
+.wrap-texto {
+    font-family: 'Space Mono';
+    color: #fff;
+    text-align: center;
+    width: 70%;
+    margin-top: 30px;
+}
+
+.wrap-texto p {
+    margin-top: 75px;
+}
