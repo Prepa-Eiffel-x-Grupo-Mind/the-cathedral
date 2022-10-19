@@ -14,38 +14,48 @@
     font-family: 'Space Mono';
     color: #fff;
     text-align: center;
-    width: 50%;
-    margin-top: 30px;
+    width: 70em;
+    margin-top: 15px;
 }
 
 header {
+    top: 10px;
+    position: relative;
+    font-family: 'Space Mono';
+    font-size: 20px;
+    position: fixed;
+    margin-top: 15px;
     background: #000123;
     width: 100%;
-    clear: both;
-    content: '';
-    display: table;
+    display: flex;
+    align-items: center;
 
 }
 
-menu {
+.menu {
     width: 900px;
     margin: 0 auto;
 }
 
-.img {
-    width: 350px;
-    height: 150px;
+header img {
+    height: 100%;
     float: left;
     padding: 10px;
 }
 
 nav {
-    float: right;
+    width: 75%;
+    font-size: 1.5em;
+}
+
+nav ul {
+    display: flex;
+    justify-content: flex-end;
+    width: 100%;
 }
 
 nav ul li {
     list-style: none;
-    margin-left: 175px;
     padding: 10px;
     float: left;
 }
@@ -66,4 +76,9 @@ nav ul li a::before {
     top: 10;
     position: absolute;
     transition: widht 1s;
+}
+
+.menu {
+    margin-top: 15px;
+    color: transparent;
 }
