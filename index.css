@@ -1,8 +1,15 @@
 body {
     background-color: #000123;
-    
+
 }
+
 @font-face {
     font-family: "Bebas Neue";
-    src:url(BebasNeue-Regular.otf)
+    src: url(BebasNeue-Regular.otf)
+}
+
+section {
+    width: 100%;
+    height: 100%;
+
 }
