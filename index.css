@@ -1,0 +1,15 @@
+body {
+  margin: 0;
+}
+
+.img {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: url(/image\ copy\ 2.png);
+  background-size: cover;
+  background-position: center;
+
+}
