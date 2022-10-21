@@ -1,3 +1,9 @@
+@font-face {
+    font-family: "Bebas Neue";
+    src: url("BebasNeue-Regular.ttf");
+}
+
+
 .wrap {
     width: 100vw;
     height: 100vh;
@@ -8,20 +14,20 @@
     background: url(/Captura\ de\ pantalla\ 2022.png);
     background-size: cover;
     background-position: center;
-    font-family: 'Crimson Pro';
+    font-family: 'Bebas Neue';
 }
 
 .wrap-texto {
 
-    color: #fff;
+    color: white;
     text-align: center;
-    width: 80%;
+    width: 100%;
 }
 
 .wrap-texto h1 {
     color: #A6A6A6;
     margin: 0;
-    padding-bottom: 150px;
+    padding-bottom: 50px;
     margin-top: 50px;
 }
 
@@ -29,6 +35,13 @@
     color: white;
 }
 
+.caja .MEGA {
+
+    color: black;
+}
+
 .caja {
-    margin-top: 100px;
+    margin-top: 200px;
+    padding: 0 40px;
+
 }
