@@ -10,8 +10,8 @@ body {
 }
 
 @font-face {
-    font-family: 'Avenir Light';
-    src: url(AvenirLTStd-Book.otf);
+    font-family: 'Avenir Ligth';
+    src: url("AvenirLTStd-Roman.otf");
 }
 
 .decoration {
@@ -28,4 +28,17 @@ body {
     background-image: url('image.png');
     background-size: cover;
     background-position: center;
+    padding-left: 10%;
+    padding-top: 5%;
+    font-size: 8pt;
+    font-family: 'Avenir Ligth';
+}
+
+.content h1 {
+    font-size: 70pt;
+    color: #e2ba7f;
+}
+
+.content h2 {
+    margin-top: 30px;
 }
