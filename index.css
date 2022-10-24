@@ -1,6 +1,5 @@
 body {
     background-color: #000123;
-
 }
 
 @font-face {
@@ -9,7 +8,51 @@ body {
 }
 
 section {
-    width: 100%;
-    height: 100%;
+    width: 100vw;
+    height: 100vh;
+    margin: 0;
+    position: relative;
+}
 
+
+
+section img {
+    position: absolute;
+    left: 200px;
+    top: 100px;
+    width: 56%;
+
+}
+
+section div {
+    font-family: 'Bebas Neue';
+    width: 9em;
+    color: #E2BA7F;
+    font-size: 110px;
+    position: absolute;
+    left: 800px;
+    top: 270px;
+}
+
+section:nth-child(2) div {
+    left: 1200px;
+    top: 270px;
+    color: white;
+    font-size: 60pt;
+}
+
+section:nth-child(2) img {
+    width: 40%;
+}
+
+section:nth-child(3) div {
+    left: 100px;
+    top: 370px;
+    color: white;
+    font-size: 60pt;
+}
+
+section:nth-child(3) img {
+    left: 50%;
+    width: 40%;
 }
