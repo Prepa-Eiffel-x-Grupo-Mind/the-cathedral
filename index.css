@@ -4,6 +4,12 @@
 }
 
 @font-face {
+    font-family: "Bebas Neue";
+    src: url(BebasNeue-Regular.otf)
+}
+
+
+@font-face {
     font-family: 'BebasNeue';
     src: url(BebasNeue\ Regular.otf);
 }
@@ -19,6 +25,7 @@ body {
     margin: 0;
     width: 100%;
     height: 100%;
+    background-color: #000123;
 }
 
 header {
@@ -59,10 +66,9 @@ header nav ul li {
     padding: 18px;
     background-size: cover;
     background-position: center;
+
     position: relative;
 }
-
-
 
 header nav ul li a {
     text-decoration: none;
@@ -70,6 +76,65 @@ header nav ul li a {
     font-weight: bold;
     position: relative;
 }
+
+
+.description {
+    position: relative;
+    width: 100%;
+}
+
+
+section {
+    width: 100vw;
+    height: 100vh;
+    margin: 0;
+    position: relative;
+}
+
+
+
+
+section img {
+    position: absolute;
+    left: 200px;
+    top: 100px;
+    width: 56%;
+
+}
+
+section div {
+    font-family: 'Bebas Neue';
+    width: 9em;
+    color: #E2BA7F;
+    font-size: 110px;
+    position: absolute;
+    left: 1000px;
+    top: 400px;
+}
+
+section:nth-child(2) div {
+    left: 1200px;
+    top: 270px;
+    color: white;
+    font-size: 60pt;
+}
+
+section:nth-child(2) img {
+    width: 40%;
+}
+
+section:nth-child(3) div {
+    left: 100px;
+    top: 370px;
+    color: white;
+    font-size: 60pt;
+}
+
+section:nth-child(3) img {
+    left: 50%;
+    width: 40%;
+}
+
 
 .home {
     width: 100vw;
