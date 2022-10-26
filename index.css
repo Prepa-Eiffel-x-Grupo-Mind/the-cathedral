@@ -1,21 +1,19 @@
-.wrap {
-    width: 100vw;
-    height: 100vh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: url(/imagenes/Captura\ de\ pantalla\ .png);
-    background-size: cover;
-    background-position: center;
+@font-face {
+    font-family: 'BebasNeue';
+    src: url(BebasNeue\ Regular.otf);
+}
+
+@font-face {
+    font-family: 'HKGrotesk';
+    src: url(HKGrotesk-MediumLegacy.otf);
 }
 
 
-.wrap-texto {
-    font-family: 'Space Mono';
-    color: #fff;
-    text-align: center;
-    width: 70em;
-    margin-top: 15px;
+html,
+body {
+    margin: 0;
+    width: 100%;
+    height: 100%;
 }
 
 header {
@@ -30,6 +28,7 @@ header {
     align-items: center;
     display: flex;
     height: 7%;
+    z-index: 2;
 
 }
 
@@ -38,43 +37,171 @@ header img {
     float: left;
 }
 
-nav {
+header nav {
     width: 75%;
     font-size: 1.5em;
     float: right;
 }
 
-nav ul {
+header nav ul {
     display: flex;
     justify-content: flex-end;
     width: 100%;
 }
 
-nav ul li {
+header nav ul li {
     list-style: none;
     padding: 18px;
-    float: left;
+    background-size: cover;
+    background-position: center;
+    position: relative;
 }
 
-nav ul li a {
+
+
+header nav ul li a {
     text-decoration: none;
     color: white;
     font-weight: bold;
     position: relative;
 }
 
-nav ul li a::before {
-    display: block;
-    content: '';
+.home {
+    width: 100vw;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: url(imagenes/catedral.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+
+.home .wrap-texto {
+    font-family: 'Space Mono';
+    color: #fff;
+    text-align: center;
+    width: 70em;
+    margin-top: 15px;
+}
+
+
+.home::after {
+    content: "";
     width: 100%;
-    background: transparent;
-    height: 10px;
-    top: 10;
+    height: 100%;
+    background-color: #000123;
     position: absolute;
-    transition: 1s;
+    opacity: 40%;
+}
+
+.home .wrap-texto {
+    font-family: "Space Mono";
+    color: #fff;
+    text-align: center;
+    width: 70%;
+    margin-top: 30px;
+    z-index: 1;
+}
+
+
+.feedback {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: url(images/image.png);
+    background-size: cover;
+    background-position: center;
+}
+
+.feedback .wrap-texto {
+    font-family: 'BebasNeue';
+    color: #fff;
+    text-align: center;
+    width: 70%;
+    margin-top: 40px;
+}
+
+.feedback .wrap-texto p {
+    margin-top: 10px;
+}
+
+.feedback .wrap-texto h1 {
+
+    margin-top: 15px;
+    margin-bottom: 200px;
+}
+
+.feedback .wrap-texto h2 {
+    margin: 50px;
+}
+
+.feedback .wrap-texto p {
+    margin: 50px;
+}
+
+
+.social {
+    width: 300px;
+    margin-top: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.social img {
+    filter: invert(100%);
+    width: 60px;
+
+}
+
+.social img:nth-child(4) {
+    width: 50px;
+}
+
+footer {
+    background: #0B0B22;
+    width: 100%;
+    clear: both;
+    content: '';
+    display: table;
+
+}
+
+
+footer img {
+    width: 290px;
+    float: left;
+    padding: 0px;
+}
+
+footer nav {
+    float: right;
+    margin-right: 20px;
+}
+
+footer nav ul li {
+    list-style: none;
+    margin-left: 50px;
+    padding: 10px 0;
+    float: left;
+    font-size: 26px;
+    font-family: 'HKGrotesk';
+}
+
+footer nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    position: relative;
 }
 
 .menu {
     margin-top: 15px;
     color: transparent;
+    width: 100%;
+    margin: 0 auto;
 }
