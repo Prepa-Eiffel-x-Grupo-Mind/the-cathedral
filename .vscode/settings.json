@@ -1,4 +1,7 @@
 {
+<<<<<<< HEAD
+    "liveServer.settings.port": 5501
+=======
     "workbench.colorCustomizations": {
         "activityBar.activeBackground": "#5e5e5c",
         "activityBar.background": "#5e5e5c",
@@ -19,4 +22,5 @@
         "titleBar.inactiveForeground": "#e7e7e799"
     },
     "peacock.color": "#444443"
+>>>>>>> main
 }
