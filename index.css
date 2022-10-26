@@ -16,6 +16,96 @@ body {
     height: 100%;
 }
 
+header {
+    top: 10px;
+    position: relative;
+    font-family: 'Space Mono';
+    font-size: 20px;
+    position: fixed;
+    margin-top: 30px;
+    background: #000123;
+    width: 100%;
+    align-items: center;
+    display: flex;
+    height: 7%;
+    z-index: 2;
+
+}
+
+header img {
+    height: 100%;
+    float: left;
+}
+
+header nav {
+    width: 75%;
+    font-size: 1.5em;
+    float: right;
+}
+
+header nav ul {
+    display: flex;
+    justify-content: flex-end;
+    width: 100%;
+}
+
+header nav ul li {
+    list-style: none;
+    padding: 18px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+
+
+header nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    position: relative;
+}
+
+.home {
+    width: 100vw;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: url(imagenes/catedral.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+
+.home .wrap-texto {
+    font-family: 'Space Mono';
+    color: #fff;
+    text-align: center;
+    width: 70em;
+    margin-top: 15px;
+}
+
+
+.home::after {
+    content: "";
+    width: 100%;
+    height: 100%;
+    background-color: #000123;
+    position: absolute;
+    opacity: 40%;
+}
+
+.home .wrap-texto {
+    font-family: "Space Mono";
+    color: #fff;
+    text-align: center;
+    width: 70%;
+    margin-top: 30px;
+    z-index: 1;
+}
+
+
 .feedback {
     width: 100%;
     height: 100%;
@@ -88,12 +178,12 @@ footer img {
     padding: 0px;
 }
 
-nav {
+footer nav {
     float: right;
     margin-right: 20px;
 }
 
-nav ul li {
+footer nav ul li {
     list-style: none;
     margin-left: 50px;
     padding: 10px 0;
@@ -102,88 +192,16 @@ nav ul li {
     font-family: 'HKGrotesk';
 }
 
-nav ul li a {
+footer nav ul li a {
     text-decoration: none;
     color: white;
     font-weight: bold;
     position: relative;
 }
 
-.home {
-    width: 100vw;
-    height: 100vh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: url(catedral.jpg);
-    background-size: cover;
-    background-position: center;
-    position: relative;
-}
-
-.home::after {
-    content: "";
+.menu {
+    margin-top: 15px;
+    color: transparent;
     width: 100%;
-    height: 100%;
-    background-color: #000123;
-    position: absolute;
-    opacity: 40%;
-}
-
-.home .wrap-texto {
-    font-family: "Space Mono";
-    color: #fff;
-    text-align: center;
-    width: 70%;
-    margin-top: 30px;
-    z-index: 1;
-}
-
-header {
-    background: #000123;
-    width: 100%;
-    clear: both;
-    content: "";
-    display: table;
-}
-
-menu {
-    width: 900px;
     margin: 0 auto;
-}
-
-.img {
-    width: 350px;
-    height: 150px;
-    float: left;
-    padding: 10px;
-}
-
-nav {
-    float: right;
-}
-
-nav ul li {
-    list-style: none;
-    margin-left: 175px;
-    padding: 10px;
-    float: left;
-}
-
-nav ul li a {
-    text-decoration: none;
-    color: white;
-    font-weight: bold;
-    position: relative;
-}
-
-nav ul li a::before {
-    display: block;
-    content: "";
-    width: 100%;
-    background: transparent;
-    height: 10px;
-    top: 10;
-    position: absolute;
-    transition: widht 1s;
 }
