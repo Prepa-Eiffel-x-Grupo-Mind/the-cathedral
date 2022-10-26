@@ -101,7 +101,7 @@ section:nth-child(2) div {
     left: 1200px;
     top: 270px;
     color: white;
-    font-size: 60pt;
+    font-size: 40pt;
 }
 
 section:nth-child(2) img {
@@ -112,7 +112,7 @@ section:nth-child(3) div {
     left: 100px;
     top: 370px;
     color: white;
-    font-size: 60pt;
+    font-size: 40pt;
 }
 
 section:nth-child(3) img {
