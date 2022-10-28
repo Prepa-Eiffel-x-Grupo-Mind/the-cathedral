@@ -216,6 +216,10 @@ header nav ul li a {
   color: #e2ba7f;
 }
 
+.creator-name a:link {
+  color: #e2ba7f;
+}
+
 .creators1 {
   position: absolute;
   color: white;
