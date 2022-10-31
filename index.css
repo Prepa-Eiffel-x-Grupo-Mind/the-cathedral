@@ -326,6 +326,13 @@ header nav ul li a {
   font-family: "Bebas Neue";
 }
 
+.download p.text {
+  color: white;
+  background-color: transparent;
+  margin-top: 250px;
+  font-size: 150px;
+}
+
 .download .wrap-texto {
   color: white;
   text-align: center;
