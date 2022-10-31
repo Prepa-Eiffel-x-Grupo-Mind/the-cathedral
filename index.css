@@ -210,7 +210,19 @@ header nav ul li a {
 
 .creator-name a {
   text-decoration: none;
+
 }
+
+.creator-name img {
+  display: none;
+}
+
+.creator-name:hover img {
+  display: inline-block;
+  width: 150px;
+  border-radius: 90px;
+}
+
 
 .creator-name a:visited {
   color: #e2ba7f;
