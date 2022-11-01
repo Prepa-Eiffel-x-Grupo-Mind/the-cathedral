@@ -10,7 +10,10 @@
   <link href="https://fonts.googleapis.com/css2?family=Space+Mono&display=swap" rel="stylesheet">
 
   <style>
-    html,
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
       margin: 0;
       width: 100%;
@@ -46,10 +49,10 @@
       <img src="imagenes/Captura de pantalla 2222.png" alt="">
       <nav>
         <ul>
-          <li><a href="#">Game</a></li>
-          <li><a href="#">Creators</a></li>
-          <li><a href="#">Support</a></li>
-          <li><a href="#">Download</a></li>
+          <li><a href="#Game">Game</a></li>
+          <li><a href="#Creators">Creators</a></li>
+          <li><a href="#Support">Support</a></li>
+          <li><a href="#Download">Download</a></li>
         </ul>
       </nav>
 
@@ -63,7 +66,7 @@
     </div>
     <div class="description">
 
-      <section>
+      <section id="Game">
         <div class="Protagonist"></div>
         <img src="elpadre.png" />
         <div>
@@ -88,8 +91,7 @@
       </section>
     </div>
 
-    <div class="creators">
-
+    <div id="Creators" class="creators">
       <div class="img">
       </div>
       <div class="titulo">
@@ -133,6 +135,7 @@
           <br> Game designer
           <br> Co-funder of the
           <br> Cathedral
+          <br> Designer at Goggle
 
         </p>
       </div>
@@ -147,7 +150,6 @@
           <br> Marketing Director
           <br> Co-funder of the
           <br> Cathedral
-
         </p>
       </div>
       <div class="creators4">
@@ -158,6 +160,7 @@
           <br> Marketing
           <br> Co-funder of the
           <br> Cathedral
+          <br> Designer at Apple
 
         </p>
       </div>
@@ -165,7 +168,7 @@
 
 
 
-    <div class="download">
+    <div id="Download" class="download">
       <div class="wrap-texto">
         <h1 style="font-size: 170px;"> </h1>
       </div>
@@ -178,7 +181,7 @@
 
 
 
-    <div class="feedback">
+    <div id="Support" class="feedback">
       <div class="wrap-texto">
         <h1 style="font-size: 150px;">SEND US A <br />MESSAGE</h1>
         <h2 style="font-size: 48px;">
