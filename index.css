@@ -206,21 +206,33 @@ header nav ul li a {
 .creator-name {
   font-family: "HKGrotesk-Bold";
   color: #e2ba7f;
+  position: relative;
 }
+
 
 .creator-name a {
   text-decoration: none;
-
+  display: block;
 }
 
-.creator-name img {
+
+.creator-name .circle {
+  background-color: white;
+  overflow: hidden;
+  width: 4em;
+  height: 4em;
+  right: 0;
+  justify-content: center;
+  align-items: center;
+  border-radius: 25em;
+  position: absolute;
   display: none;
+  position: absolute;
+  filter: drop-shadow(5px 7px 13px rgb(230, 42, 0));
 }
 
-.creator-name:hover img {
-  display: inline-block;
-  width: 150px;
-  border-radius: 90px;
+.creator-name:hover .circle {
+  display: flex;
 }
 
 
@@ -242,6 +254,31 @@ header nav ul li a {
   font-family: "HKGrotesk-Bold";
 }
 
+.creators1 a {
+  text-decoration: none;
+  display: block;
+}
+
+.creators1 .circle {
+  background-color: white;
+  overflow: hidden;
+  width: 4em;
+  height: 4em;
+  right: 0;
+  justify-content: center;
+  align-items: center;
+  border-radius: 25em;
+  position: absolute;
+  display: none;
+  position: absolute;
+  filter: drop-shadow(5px 7px 13px rgb(255, 255, 255));
+}
+
+
+
+
+
+
 .creators2 {
   position: absolute;
   color: white;
@@ -251,6 +288,27 @@ header nav ul li a {
   color: white;
   font-family: "HKGrotesk-Bold";
 }
+
+.creators2 a {
+  text-decoration: none;
+  display: block;
+}
+
+.creators2 .circle {
+  background-color: white;
+  overflow: hidden;
+  width: 4em;
+  height: 4em;
+  right: 0;
+  justify-content: center;
+  align-items: center;
+  border-radius: 25em;
+  position: absolute;
+  display: none;
+  position: absolute;
+  filter: drop-shadow(5px 7px 13px rgb(186, 92, 4));
+}
+
 
 .creators3 {
   position: absolute;
@@ -262,6 +320,27 @@ header nav ul li a {
   font-family: "HKGrotesk-Bold";
 }
 
+.creators3 a {
+  text-decoration: none;
+  display: block;
+}
+
+.creators3 .circle {
+  background-color: white;
+  overflow: hidden;
+  width: 4em;
+  height: 4em;
+  right: 0;
+  justify-content: center;
+  align-items: center;
+  border-radius: 25em;
+  position: absolute;
+  display: none;
+  position: absolute;
+  filter: drop-shadow(5px 7px 13px rgb(13, 255, 0));
+}
+
+
 .creators4 {
   position: absolute;
   color: white;
@@ -270,6 +349,26 @@ header nav ul li a {
   font-size: 33px;
   color: white;
   font-family: "HKGrotesk-Bold";
+}
+
+.creators4 a {
+  text-decoration: none;
+  display: block;
+}
+
+.creators4 .circle {
+  background-color: white;
+  overflow: hidden;
+  width: 4em;
+  height: 4em;
+  right: 0;
+  justify-content: center;
+  align-items: center;
+  border-radius: 25em;
+  position: absolute;
+  display: none;
+  position: absolute;
+  filter: drop-shadow(5px 7px 13px red);
 }
 
 .feedback {
