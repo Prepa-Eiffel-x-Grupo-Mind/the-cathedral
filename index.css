@@ -254,26 +254,6 @@ header nav ul li a {
   font-family: "HKGrotesk-Bold";
 }
 
-.creators1 a {
-  text-decoration: none;
-  display: block;
-}
-
-.creators1 .circle {
-  background-color: white;
-  overflow: hidden;
-  width: 4em;
-  height: 4em;
-  right: 0;
-  justify-content: center;
-  align-items: center;
-  border-radius: 25em;
-  position: absolute;
-  display: none;
-  position: absolute;
-  filter: drop-shadow(5px 7px 13px rgb(255, 255, 255));
-}
-
 
 
 
@@ -289,25 +269,7 @@ header nav ul li a {
   font-family: "HKGrotesk-Bold";
 }
 
-.creators2 a {
-  text-decoration: none;
-  display: block;
-}
 
-.creators2 .circle {
-  background-color: white;
-  overflow: hidden;
-  width: 4em;
-  height: 4em;
-  right: 0;
-  justify-content: center;
-  align-items: center;
-  border-radius: 25em;
-  position: absolute;
-  display: none;
-  position: absolute;
-  filter: drop-shadow(5px 7px 13px rgb(186, 92, 4));
-}
 
 
 .creators3 {
@@ -320,25 +282,6 @@ header nav ul li a {
   font-family: "HKGrotesk-Bold";
 }
 
-.creators3 a {
-  text-decoration: none;
-  display: block;
-}
-
-.creators3 .circle {
-  background-color: white;
-  overflow: hidden;
-  width: 4em;
-  height: 4em;
-  right: 0;
-  justify-content: center;
-  align-items: center;
-  border-radius: 25em;
-  position: absolute;
-  display: none;
-  position: absolute;
-  filter: drop-shadow(5px 7px 13px rgb(13, 255, 0));
-}
 
 
 .creators4 {
@@ -351,25 +294,9 @@ header nav ul li a {
   font-family: "HKGrotesk-Bold";
 }
 
-.creators4 a {
-  text-decoration: none;
-  display: block;
-}
 
-.creators4 .circle {
-  background-color: white;
-  overflow: hidden;
-  width: 4em;
-  height: 4em;
-  right: 0;
-  justify-content: center;
-  align-items: center;
-  border-radius: 25em;
-  position: absolute;
-  display: none;
-  position: absolute;
-  filter: drop-shadow(5px 7px 13px red);
-}
+
+
 
 .feedback {
   width: 100%;
