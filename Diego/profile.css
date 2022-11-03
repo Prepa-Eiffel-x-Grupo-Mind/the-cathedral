@@ -8,6 +8,10 @@
     src: url(/FontsFree-Net-Avenir-Light.ttf)
 }
 
+body {
+    display: flex;
+}
+
 .decoration {
     background-image: radial-gradient(black 50%, #AAC5FF);
     width: 53%;
