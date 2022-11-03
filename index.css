@@ -209,7 +209,6 @@ header nav ul li a {
   position: relative;
 }
 
-
 .creator-name a {
   text-decoration: none;
   display: block;
@@ -233,11 +232,6 @@ header nav ul li a {
   font-family: "HKGrotesk-Bold";
 }
 
-
-
-
-
-
 .creators2 {
   position: absolute;
   color: white;
@@ -247,9 +241,6 @@ header nav ul li a {
   color: white;
   font-family: "HKGrotesk-Bold";
 }
-
-
-
 
 .creators3 {
   position: absolute;
@@ -261,8 +252,6 @@ header nav ul li a {
   font-family: "HKGrotesk-Bold";
 }
 
-
-
 .creators4 {
   position: absolute;
   color: white;
@@ -272,10 +261,6 @@ header nav ul li a {
   color: white;
   font-family: "HKGrotesk-Bold";
 }
-
-
-
-
 
 .feedback {
   width: 100%;
@@ -345,7 +330,6 @@ header nav ul li a {
 
 .download p.text {
   color: white;
-  background-color: transparent;
   margin-top: 250px;
   font-size: 150px;
 }
