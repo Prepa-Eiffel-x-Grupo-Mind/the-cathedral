@@ -196,6 +196,75 @@ header nav ul li a {
   text-align: center;
 }
 
+.creator {
+  position: absolute;
+  top: 22%;
+  left: 13%;
+  font-size: 33px;
+  color: white;
+  font-family: "HKGrotesk-Bold";
+}
+
+.creator-name {
+  font-family: "HKGrotesk-Bold";
+  color: #e2ba7f;
+  position: relative;
+}
+
+.creator-name a {
+  text-decoration: none;
+  display: block;
+}
+
+.creator-name a:visited {
+  color: #e2ba7f;
+}
+
+.creator-name a:link {
+  color: #e2ba7f;
+}
+
+.creators1 {
+  position: absolute;
+  color: white;
+  top: 22%;
+  left: 72%;
+  font-size: 33px;
+  color: white;
+  font-family: "HKGrotesk-Bold";
+}
+
+.creators2 {
+  position: absolute;
+  color: white;
+  top: 63%;
+  left: 13%;
+  font-size: 33px;
+  color: white;
+  font-family: "HKGrotesk-Bold";
+}
+
+.creators3 {
+  position: absolute;
+  color: white;
+  top: 63%;
+  left: 42%;
+  font-size: 33px;
+  color: white;
+  font-family: "HKGrotesk-Bold";
+}
+
+.creators4 {
+  position: absolute;
+  color: white;
+  top: 63%;
+  left: 72%;
+  font-size: 33px;
+  color: white;
+  font-family: "HKGrotesk-Bold";
+}
+
+
 .feedback {
   width: 100%;
   height: 100%;
@@ -228,9 +297,7 @@ header nav ul li a {
   margin: 50px;
 }
 
-.feedback .wrap-texto p {
-  margin: 50px;
-}
+
 
 .social {
   width: 300px;
@@ -260,6 +327,12 @@ header nav ul li a {
   background-size: cover;
   background-position: center;
   font-family: "Bebas Neue";
+}
+
+.download p.text {
+  color: white;
+  margin-top: 250px;
+  font-size: 150px;
 }
 
 .download .wrap-texto {
