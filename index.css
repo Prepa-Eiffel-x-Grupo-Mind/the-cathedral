@@ -118,6 +118,7 @@ section:nth-child(3) div {
   font-size: 40pt;
 }
 
+
 section:nth-child(3) img {
   left: 50%;
   width: 40%;
@@ -166,6 +167,7 @@ header nav ul li a {
   margin-top: 30px;
   z-index: 1;
 }
+
 
 .creators {
   position: relative;
@@ -262,6 +264,7 @@ header nav ul li a {
   font-family: "HKGrotesk-Bold";
 }
 
+
 .feedback {
   width: 100%;
   height: 100%;
@@ -294,9 +297,7 @@ header nav ul li a {
   margin: 50px;
 }
 
-.feedback .wrap-texto p {
-  margin: 50px;
-}
+
 
 .social {
   width: 300px;
