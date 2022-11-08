@@ -1,241 +1,257 @@
 @font-face {
-    font-family: "Bebas Neue";
-    src: url(BebasNeue-Regular.otf)
+  font-family: "Avenir Ligth";
+  src: url("/AvenirLTStd-Roman.otf");
 }
 
 @font-face {
-    font-family: "HKGrotesk-Bold";
-    src: url("HKGrotesk-Bold.otf");
+  font-family: "Bebas Neue";
+  src: url(BebasNeue-Regular.otf);
 }
 
 @font-face {
-    font-family: 'BebasNeue';
-    src: url(BebasNeue\ Regular.otf);
+  font-family: "HKGrotesk-Bold";
+  src: url("HKGrotesk-Bold.otf");
 }
 
 @font-face {
-    font-family: 'HKGrotesk';
-    src: url(HKGrotesk-MediumLegacy.otf);
+  font-family: "BebasNeue";
+  src: url(BebasNeue\ Regular.otf);
 }
 
+@font-face {
+  font-family: "HKGrotesk";
+  src: url(HKGrotesk-MediumLegacy.otf);
+}
 
 html,
 body {
-    margin: 0;
-    width: 100%;
-    height: 100%;
-    background-color: #000123;
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #000123;
 }
 
 header {
-    top: 10px;
-    position: relative;
-    font-family: 'Space Mono';
-    font-size: 20px;
-    position: fixed;
-    margin-top: 30px;
-    background: #000123;
-    width: 100%;
-    align-items: center;
-    display: flex;
-    height: 7%;
-    z-index: 2;
+  top: 10px;
+  position: relative;
+  font-family: "Space Mono";
+  font-size: 20px;
+  position: fixed;
+  margin-top: 30px;
+  background: #000123;
+  width: 100%;
+  align-items: center;
+  display: flex;
+  height: 7%;
+  z-index: 2;
 }
 
 header img {
-    height: 100%;
-    float: left;
+  height: 100%;
+  float: left;
 }
 
 header nav {
-    width: 75%;
-    font-size: 1.5em;
-    float: right;
+  width: 75%;
+  font-size: 1.5em;
+  float: right;
 }
 
 header nav ul {
-    display: flex;
-    justify-content: flex-end;
-    width: 100%;
+  display: flex;
+  justify-content: flex-end;
+  width: 100%;
 }
 
 header nav ul li {
-    list-style: none;
-    padding: 18px;
-    background-size: cover;
-    background-position: center;
-    position: relative;
+  list-style: none;
+  padding: 18px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
 }
 
 .download {
-    position: relative;
-    width: 100%;
+  position: relative;
+  width: 100%;
 }
 
 section {
-    width: 100vw;
-    height: 100vh;
-    margin: 0;
-    position: relative;
+  width: 100vw;
+  height: 100vh;
+  margin: 0;
+  position: relative;
 }
 
 section img {
-    position: absolute;
-    left: 200px;
-    top: 100px;
-    width: 56%;
-
+  position: absolute;
+  left: 200px;
+  top: 100px;
+  width: 56%;
 }
 
 section div {
-    font-family: 'Bebas Neue';
-    width: 9em;
-    color: #E2BA7F;
-    font-size: 110px;
-    position: absolute;
-    left: 800px;
-    top: 270px;
+  font-family: "Bebas Neue";
+  width: 9em;
+  color: #e2ba7f;
+  font-size: 110px;
+  position: absolute;
+  left: 800px;
+  top: 270px;
 }
 
 section:nth-child(2) div {
-    left: 1200px;
-    top: 270px;
-    color: white;
-    font-size: 40pt;
+  left: 1200px;
+  top: 270px;
+  color: white;
+  font-size: 40pt;
 }
 
 section:nth-child(2) img {
-    width: 40%;
+  width: 40%;
 }
 
 section:nth-child(3) div {
-    left: 100px;
-    top: 370px;
-    color: white;
-    font-size: 40pt;
+  left: 100px;
+  top: 370px;
+  color: white;
+  font-size: 40pt;
 }
 
+
 section:nth-child(3) img {
-    left: 50%;
-    width: 40%;
+  left: 50%;
+  width: 40%;
 }
 
 header nav ul li a {
-    text-decoration: none;
-    color: white;
-    font-weight: bold;
-    position: relative;
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  position: relative;
 }
 
 .home {
-    width: 100vw;
-    height: 100%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: url(imagenes/catedral.jpg);
-    background-size: cover;
-    background-position: center;
+  width: 100vw;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: url(imagenes/catedral.jpg);
+  background-size: cover;
+  background-position: center;
 }
-
 
 .home .wrap-texto {
-    font-family: 'Space Mono';
-    color: #fff;
-    text-align: center;
-    width: 70em;
-    margin-top: 15px;
+  font-family: "Space Mono";
+  color: #fff;
+  text-align: center;
+  width: 70em;
+  margin-top: 15px;
 }
-
 
 .home::after {
-    content: "";
-    width: 100%;
-    height: 100%;
-    background-color: #000123;
-    position: absolute;
-    opacity: 40%;
+  content: "";
+  width: 100%;
+  height: 100%;
+  background-color: #000123;
+  position: absolute;
+  opacity: 40%;
 }
 
 .home .wrap-texto {
-    font-family: "Space Mono";
-    color: #fff;
-    text-align: center;
-    width: 70%;
-    margin-top: 30px;
-    z-index: 1;
+  font-family: "Space Mono";
+  color: #fff;
+  text-align: center;
+  width: 70%;
+  margin-top: 30px;
+  z-index: 1;
 }
 
+
 .creators {
-    position: relative;
-    width: 100%;
-    height: 100%;
+  position: relative;
+  width: 100%;
+  height: 100%;
 }
 
 .img {
-    width: 100vw;
-    height: 100vh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: url(/image\ copy\ 2.png);
-    background-size: cover;
-    background-position: center;
-
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: url(/image\ copy\ 2.png);
+  background-size: cover;
+  background-position: center;
 }
 
 .titulo {
-    font-family: 'BebasNeue';
-    position: absolute;
-    top: 100px;
-    left: 43%;
-    color: white;
-    font-size: 40px;
-    text-align: center;
+  font-family: "BebasNeue";
+  position: absolute;
+  top: 100px;
+  left: 43%;
+  color: white;
+  font-size: 40px;
+  text-align: center;
 }
 
 .creator {
-    position: absolute;
-    top: 22%;
-    left: 13%;
-    font-size: 33px;
-    color: white;
-    font-family: 'HKGrotesk-Bold';
+  position: absolute;
+  top: 22%;
+  left: 13%;
+  font-size: 33px;
+  color: white;
+  font-family: "HKGrotesk-Bold";
 }
 
 .creator-name {
-    font-family: 'HKGrotesk-Bold';
-    color: #e2ba7f;
+  font-family: "HKGrotesk-Bold";
+  color: #e2ba7f;
+  position: relative;
+}
+
+.creator-name a {
+  text-decoration: none;
+  display: block;
+}
+
+.creator-name a:visited {
+  color: #e2ba7f;
+}
+
+.creator-name a:link {
+  color: #e2ba7f;
 }
 
 .creators1 {
-    position: absolute;
-    color: white;
-    top: 22%;
-    left: 72%;
-    font-size: 33px;
-    color: white;
-    font-family: 'HKGrotesk-Bold';
+  position: absolute;
+  color: white;
+  top: 22%;
+  left: 72%;
+  font-size: 33px;
+  color: white;
+  font-family: "HKGrotesk-Bold";
 }
 
 .creators2 {
-    position: absolute;
-    color: white;
-    top: 63%;
-    left: 13%;
-    font-size: 33px;
-    color: white;
-    font-family: 'HKGrotesk-Bold';
+  position: absolute;
+  color: white;
+  top: 63%;
+  left: 13%;
+  font-size: 33px;
+  color: white;
+  font-family: "HKGrotesk-Bold";
 }
 
 .creators3 {
-    position: absolute;
-    color: white;
-    top: 63%;
-    left: 42%;
-    font-size: 33px;
-    color: white;
-    font-family: 'HKGrotesk-Bold';
+  position: absolute;
+  color: white;
+  top: 63%;
+  left: 42%;
+  font-size: 33px;
+  color: white;
+  font-family: "HKGrotesk-Bold";
 }
 
 .creators4 {
@@ -246,4 +262,5 @@ header nav ul li a {
     font-size: 33px;
     color: white;
     font-family: 'HKGrotesk-Bold';
-}
+ }
+   
