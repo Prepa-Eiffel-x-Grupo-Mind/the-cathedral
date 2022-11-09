@@ -1,0 +1,70 @@
+.download {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: url(/static/images/download-background.jpg);
+  background-size: cover;
+  background-position: center;
+  font-family: "Bebas Neue Bold";
+}
+
+.download::before {
+  position: absolute;
+  content: "";
+  width: 100%;
+  height: 100%;
+  background-color: #000123;
+  opacity: 50%;
+}
+
+.download .wrap-texto {
+  color: white;
+  text-align: center;
+  width: 100%;
+  z-index: 1;
+}
+
+.download .wrap-texto h1 {
+  color: #a6a6a6;
+  margin: 0;
+  padding-bottom: 50px;
+  margin-top: 50px;
+  z-index: 1;
+}
+
+.caja p {
+  color: white;
+}
+
+.caja .MEGA {
+  color: black;
+}
+
+.caja {
+  margin-top: 200px;
+  padding: 0 40px;
+  text-decoration: none;
+  z-index: 1;
+}
+
+.caja {
+  border-radius: 20px;
+  background-color: #e2ba7f;
+  padding: 0px;
+}
+
+.caja p {
+  margin: 0;
+}
+
+.download .thanks {
+  color: white;
+  font-size: 13em;
+  top: 0;
+  bottom: 0;
+  z-index: 1;
+  margin: 0;
+}

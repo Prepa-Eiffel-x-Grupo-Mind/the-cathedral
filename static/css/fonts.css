@@ -1,0 +1,34 @@
+@font-face {
+  font-family: "Avenir Ligth";
+  src: url(/static/fonts/AvenirLTStd-Roman.otf);
+}
+
+@font-face {
+  font-family: "Bebas Neue";
+  src: url(/static/fonts/BebasNeue-Regular.otf);
+}
+
+@font-face {
+  font-family: "Bebas Neue Bold";
+  src: url(/static/fonts/BebasNeue-Bold.otf);
+}
+
+@font-face {
+  font-family: "HKGrotesk-Bold";
+  src: url(/static/fonts/HKGrotesk-Bold.otf);
+}
+
+@font-face {
+  font-family: "HKGrotesk";
+  src: url(/static/fonts/HKGrotesk-MediumLegacy.otf);
+}
+
+@font-face {
+  font-family: "Poppins Semi Bold";
+  src: url(/static/fonts/Poppins-SemiBold.ttf);
+}
+
+@font-face {
+  font-family: "Avenir Light2";
+  src: url(/static/fonts/FontsFree-Net-Avenir-Light.ttf);
+}
