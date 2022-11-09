@@ -1,26 +1,5 @@
-@font-face {
-  font-family: "Avenir Ligth";
-  src: url("/AvenirLTStd-Roman.otf");
-}
-
-@font-face {
-  font-family: "Bebas Neue";
-  src: url(BebasNeue-Regular.otf);
-}
-
-@font-face {
-  font-family: "HKGrotesk-Bold";
-  src: url("HKGrotesk-Bold.otf");
-}
-
-@font-face {
-  font-family: "BebasNeue";
-  src: url(BebasNeue\ Regular.otf);
-}
-
-@font-face {
-  font-family: "HKGrotesk";
-  src: url(HKGrotesk-MediumLegacy.otf);
+html {
+  scroll-behavior: smooth;
 }
 
 html,
@@ -91,7 +70,7 @@ section img {
 }
 
 section div {
-  font-family: "Bebas Neue";
+  font-family: "Bebas Neue Bold";
   width: 9em;
   color: #e2ba7f;
   font-size: 110px;
@@ -117,7 +96,6 @@ section:nth-child(3) div {
   color: white;
   font-size: 40pt;
 }
-
 
 section:nth-child(3) img {
   left: 50%;
@@ -168,7 +146,6 @@ header nav ul li a {
   z-index: 1;
 }
 
-
 .creators {
   position: relative;
   width: 100%;
@@ -187,7 +164,7 @@ header nav ul li a {
 }
 
 .titulo {
-  font-family: "BebasNeue";
+  font-family: "Bebas Neue";
   position: absolute;
   top: 100px;
   left: 43%;
@@ -195,72 +172,3 @@ header nav ul li a {
   font-size: 40px;
   text-align: center;
 }
-
-.creator {
-  position: absolute;
-  top: 22%;
-  left: 13%;
-  font-size: 33px;
-  color: white;
-  font-family: "HKGrotesk-Bold";
-}
-
-.creator-name {
-  font-family: "HKGrotesk-Bold";
-  color: #e2ba7f;
-  position: relative;
-}
-
-.creator-name a {
-  text-decoration: none;
-  display: block;
-}
-
-.creator-name a:visited {
-  color: #e2ba7f;
-}
-
-.creator-name a:link {
-  color: #e2ba7f;
-}
-
-.creators1 {
-  position: absolute;
-  color: white;
-  top: 22%;
-  left: 72%;
-  font-size: 33px;
-  color: white;
-  font-family: "HKGrotesk-Bold";
-}
-
-.creators2 {
-  position: absolute;
-  color: white;
-  top: 63%;
-  left: 13%;
-  font-size: 33px;
-  color: white;
-  font-family: "HKGrotesk-Bold";
-}
-
-.creators3 {
-  position: absolute;
-  color: white;
-  top: 63%;
-  left: 42%;
-  font-size: 33px;
-  color: white;
-  font-family: "HKGrotesk-Bold";
-}
-
-.creators4 {
-    position: absolute;
-    color: white;
-    top: 63%;
-    left: 72%;
-    font-size: 33px;
-    color: white;
-    font-family: 'HKGrotesk-Bold';
- }
-   

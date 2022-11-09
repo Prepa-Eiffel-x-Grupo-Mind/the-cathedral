@@ -8,7 +8,7 @@
     background: url(../abandoned-broken-chair-creepy-wallpaper-preview.jpg);
     background-size: cover;
     background-position: center;
-    font-family: 'Bebas Neue';
+    font-family: 'Bebas Neue Bold';
 }
 
 .download::before {
@@ -50,4 +50,16 @@
     padding: 0 40px;
     text-decoration: none;
     z-index: 1;
+}
+
+
+
+.caja {
+    border-radius: 20px;
+    background-color: #E2BA7F;
+    padding: 0px;
+}
+
+.caja p {
+    margin: 0;
 }

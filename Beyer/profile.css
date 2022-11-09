@@ -1,13 +1,3 @@
-@font-face {
-  font-family: "Poppins Semi Bold";
-  src: url(/Poppins-SemiBold.ttf);
-}
-
-@font-face {
-  font-family: "Avenir Light2";
-  src: url(/FontsFree-Net-Avenir-Light.ttf);
-}
-
 body {
   display: flex;
 }
