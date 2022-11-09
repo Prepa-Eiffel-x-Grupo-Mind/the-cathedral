@@ -115,7 +115,7 @@ header nav ul li a {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: url(imagenes/catedral.jpg);
+  background: url(/imagenes/catedral.jpg);
   background-size: cover;
   background-position: center;
 }

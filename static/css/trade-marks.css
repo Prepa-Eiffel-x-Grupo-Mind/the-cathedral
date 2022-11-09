@@ -3,7 +3,7 @@ html {
 }
 
 body {
-    background-image: url("trademarks.jpg");
+    background-image: url(/static/images/trademarks-background.jpg);
     background-repeat: no-repeat;
     background-size: 100%;
     margin: 0;
