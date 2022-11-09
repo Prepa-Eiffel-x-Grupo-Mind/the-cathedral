@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Feedback Form Designe</title>
+    <link rel="stylesheet" type="text/css" href="/static/css/feedback-form.css" />
+    <script src="/static/js/submit-feedback.js"></script>
+  </head>
+
+  <body>
+    <section></section>
+    <div class="container">
+      <form id="feedback" onsubmit="onSubmitFeedback(event)">
+        <h1>Give your us your feedback</h1>
+        <div class="id">
+          <input type="text" name="name" placeholder="Full name" />
+          <i class="far fa-user"></i>
+        </div>
+        <div class="id">
+          <input
+            type="email"
+            name="email"
+            placeholder="Email address"
+          />
+          <i class="far fa-envelope"></i>
+        </div>
+        <textarea
+          name="message"
+          cols="15"
+          rows="5"
+          placeholder="Enter your opinions here.."
+        ></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </div>
+  </body>
+</html>
