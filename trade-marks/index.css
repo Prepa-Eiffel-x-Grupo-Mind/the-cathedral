@@ -1,0 +1,161 @@
+@font-face {
+    font-family: "Bebas Neue";
+    src: url(/BebasNeue-Regular.otf)
+}
+
+@font-face {
+    font-family: "HKGrotesk-Bold";
+    src: url("/HKGrotesk-Bold.otf");
+}
+
+@font-face {
+    font-family: 'BebasNeue';
+    src: url(/BebasNeue\ Regular.otf);
+}
+
+@font-face {
+    font-family: 'HKGrotesk';
+    src: url(/HKGrotesk-MediumLegacy.otf);
+}
+
+html {
+    height: 100%;
+}
+
+body {
+    background-image: url("trademarks.jpg");
+    background-repeat: no-repeat;
+    background-size: 100%;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+body::before {
+    position: absolute;
+    background-color: #000123;
+    width: 100%;
+    height: 100%;
+    content: "";
+    opacity: 60%;
+}
+
+h1 {
+    position: relative;
+    background-color: #000123;
+    text-align: center;
+    color: white;
+    font-family: 'HKGrotesk-Bold';
+    width: 100%;
+    margin-top: 20px;
+}
+
+h2 {
+    position: relative;
+    color: white;
+    text-align: center;
+    font-family: 'HKGrotesk-Bold';
+    font-size: 45px;
+}
+
+main {
+    font-family: 'HKGrotesk-Bold';
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    height: 100%;
+}
+
+main img {
+    width: 400px;
+}
+
+
+.origin img {
+    width: 800px;
+    position: absolute;
+    top: -50%;
+    left: -15%;
+}
+
+.origin .crop {
+    width: 700px;
+    height: 180px;
+    overflow: hidden;
+    position: relative;
+}
+
+
+.origin {
+    position: relative;
+    color: white;
+    text-align: left;
+    font-size: 100%;
+}
+
+.mind {
+    margin-top: 45px;
+    position: relative;
+    color: white;
+    font-size: 100%;
+}
+
+.mind p {
+    margin-top: 50px;
+    font-size: 30px;
+    margin-left: 15px;
+}
+
+.origin p {
+    margin-right: 125px;
+    text-align: right;
+    font-size: 30px;
+}
+
+footer {
+    background: #03053d;
+    width: 100%;
+    clear: both;
+    content: '';
+    display: table;
+
+}
+
+
+footer img {
+    float: left;
+    padding: 0px;
+    height: 70px;
+    overflow: hidden;
+    position: relative;
+}
+
+footer nav {
+    float: right;
+    margin-right: 20px;
+}
+
+footer nav ul li {
+    list-style: none;
+    margin-left: 50px;
+    margin-top: 3px;
+    padding: 10px 0;
+    float: left;
+    font-size: 23px;
+    font-family: 'HKGrotesk';
+}
+
+footer nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    position: relative;
+}
+
+.menu {
+    margin-top: 1px;
+    color: transparent;
+    width: 100%;
+    margin: 0 auto;
+}
