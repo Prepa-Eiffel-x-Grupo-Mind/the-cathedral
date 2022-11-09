@@ -12,6 +12,8 @@
   <link rel="stylesheet" href="/static/css/creators.css" type="text/css" />
   <link rel="stylesheet" href="/static/css/feedback.css" type="text/css" />
   <link href="https://fonts.googleapis.com/css2?family=Space+Mono&display=swap" rel="stylesheet">
+  <script src="/static/js/papadear-game-info.js"></script>
+  <script src="/static/js/say-thanks-for-download.js"></script>
 </head>
 
 
@@ -59,7 +61,6 @@
 
     <section class="History">
       <img src="/static/images/pasillo.gif">
-      <script src="./papadear-game-info.js"></script>
       <div>
         The further you go into its darkest rooms, the deeper the terror you will experience
       </div>
@@ -183,20 +184,6 @@
         <p style="font-size: 200px;">DOWNLOAD</p>
         <p class="MEGA" style="font-size: 95px;">MEGA FILE</p>
       </a>
-
-
-      <script>
-        function sayThanksForDownload() {
-          let boton = document.querySelector('a[download="The Cathedral"]')
-          let downloadSection = document.querySelector("div.download")
-          let p = document.createElement("p");
-          p.className = "text"
-          p.innerHTML = "Thanks for downloading"
-          downloadSection.append(p)
-          console.log(boton);
-          boton.remove()
-        }
-      </script>
     </div>
 
 
