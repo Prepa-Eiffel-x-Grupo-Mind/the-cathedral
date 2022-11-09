@@ -23,7 +23,7 @@ body {
     color: white;
     position: relative;
     width: 80%;
-    background-image: url('/image.png');
+    background-image: url(/static/images/profile/profile-background.png);
     background-size: cover;
     background-position: center;
     padding-left: 17em;

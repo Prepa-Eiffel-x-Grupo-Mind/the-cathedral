@@ -115,7 +115,7 @@ header nav ul li a {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: url(/imagenes/catedral.jpg);
+  background: url(/static/images/home-background.jpg);
   background-size: cover;
   background-position: center;
 }
@@ -158,7 +158,7 @@ header nav ul li a {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: url(/image.png);
+  background: url(/static/images/profile/profile-background.png);
   background-size: cover;
   background-position: center;
 }
