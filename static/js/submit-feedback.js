@@ -16,10 +16,20 @@ function onSubmitFeedback(event) {
   sendFeedback(values);
 }
 
+async function postData(url = '', data = {}) {
+  const response = await fetch(url, {
+    method: 'POST',
+    mode: 'cors',
+    headers: {
+      'Content-Type': 'application/json'
+    },
+    body: JSON.stringify(data)
+  });
+  return response.json();
+}
+
 function sendFeedback(values) {
-  console.log({ values });
   /**
-   * Delete this comment once you finish
    * Here you need to send a POST request to this endpoint https://the-cathedral-server.vercel.app/feedback
    * The first time you send it correctly you will see it in the same link
    * 
@@ -28,4 +38,10 @@ function sendFeedback(values) {
    * 
    * In any case if you have doubts ask me, no worries
    */
+  console.log({ values });
+  postData('https://the-cathedral-server.vercel.app/feedback/', {
+    name: values.name, email: values.email, message: values.message
+  }).then((data) => {
+    console.log(data);
+  }).catch(console.error)
 }
