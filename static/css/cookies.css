@@ -3,7 +3,7 @@
     bottom: 0px;
     left: 0px;
     width: 100%;
-    z-index: 999999;
+    z-index: 3;
     display: block;
 }
 
@@ -21,7 +21,7 @@
     line-height: 58px;
     font-size: 12px;
     text-align: center;
-    font-family: "Avenir Light";
+    font-family: "Avenir Ligth";
 }
 
 #infobox3 p a {
