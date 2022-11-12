@@ -1,0 +1,174 @@
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #000123;
+}
+
+header {
+  top: 10px;
+  position: relative;
+  font-family: "Space Mono";
+  font-size: 20px;
+  position: fixed;
+  margin-top: 30px;
+  background: #000123;
+  width: 100%;
+  align-items: center;
+  display: flex;
+  height: 7%;
+  z-index: 2;
+}
+
+header img {
+  height: 100%;
+  float: left;
+}
+
+header nav {
+  width: 75%;
+  font-size: 1.5em;
+  float: right;
+}
+
+header nav ul {
+  display: flex;
+  justify-content: flex-end;
+  width: 100%;
+}
+
+header nav ul li {
+  list-style: none;
+  padding: 18px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.download {
+  position: relative;
+  width: 100%;
+}
+
+section {
+  width: 100vw;
+  height: 100vh;
+  margin: 0;
+  position: relative;
+}
+
+section img {
+  position: absolute;
+  left: 200px;
+  top: 100px;
+  width: 56%;
+}
+
+section div {
+  font-family: "Bebas Neue Bold";
+  width: 9em;
+  color: #e2ba7f;
+  font-size: 110px;
+  position: absolute;
+  left: 800px;
+  top: 270px;
+}
+
+section:nth-child(2) div {
+  left: 1200px;
+  top: 270px;
+  color: white;
+  font-size: 40pt;
+}
+
+section:nth-child(2) img {
+  width: 40%;
+}
+
+section:nth-child(3) div {
+  left: 100px;
+  top: 370px;
+  color: white;
+  font-size: 40pt;
+}
+
+section:nth-child(3) img {
+  left: 50%;
+  width: 40%;
+}
+
+header nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  position: relative;
+}
+
+.home {
+  width: 100vw;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: url(/static/images/home-background.jpg);
+  background-size: cover;
+  background-position: center;
+}
+
+.home .wrap-texto {
+  font-family: "Space Mono";
+  color: #fff;
+  text-align: center;
+  width: 70em;
+  margin-top: 15px;
+}
+
+.home::after {
+  content: "";
+  width: 100%;
+  height: 100%;
+  background-color: #000123;
+  position: absolute;
+  opacity: 40%;
+}
+
+.home .wrap-texto {
+  font-family: "Space Mono";
+  color: #fff;
+  text-align: center;
+  width: 70%;
+  margin-top: 30px;
+  z-index: 1;
+}
+
+.creators {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.img {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: url(/static/images/profile/profile-background.png);
+  background-size: cover;
+  background-position: center;
+}
+
+.titulo {
+  font-family: "Bebas Neue";
+  position: absolute;
+  top: 100px;
+  left: 43%;
+  color: white;
+  font-size: 40px;
+  text-align: center;
+}
