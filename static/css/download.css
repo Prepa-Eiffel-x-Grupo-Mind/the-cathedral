@@ -9,6 +9,8 @@
   background-size: cover;
   background-position: center;
   font-family: "Bebas Neue Bold";
+  position: relative;
+  width: 100%;
 }
 
 .download::before {

@@ -10,50 +10,6 @@ body {
   background-color: #000123;
 }
 
-header {
-  top: 10px;
-  position: relative;
-  font-family: "Space Mono";
-  font-size: 20px;
-  position: fixed;
-  margin-top: 30px;
-  background: #000123;
-  width: 100%;
-  align-items: center;
-  display: flex;
-  height: 7%;
-  z-index: 2;
-}
-
-header img {
-  height: 100%;
-  float: left;
-}
-
-header nav {
-  width: 75%;
-  font-size: 1.5em;
-  float: right;
-}
-
-header nav ul {
-  display: flex;
-  justify-content: flex-end;
-  width: 100%;
-}
-
-header nav ul li {
-  list-style: none;
-  padding: 18px;
-  background-size: cover;
-  background-position: center;
-  position: relative;
-}
-
-.download {
-  position: relative;
-  width: 100%;
-}
 
 section {
   width: 100vw;

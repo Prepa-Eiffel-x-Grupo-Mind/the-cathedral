@@ -9,6 +9,15 @@
   background-position: center;
 }
 
+.feedback a {
+  text-decoration: none;
+  color: white;
+}
+
+.feedback a:hover, .feedback a:active, .feedback a:visited {
+  color: white;
+}
+
 .feedback::before {
   position: absolute;
   content: "";
